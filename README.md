@@ -1,6 +1,6 @@
 ---
 
-# 🧠 Multimodal AI Debug Assistant
+#  Multimodal AI Debug Assistant
 
 A full-stack **AI-powered debugging assistant** that analyzes **source code + runtime logs + screenshots** to generate intelligent debugging suggestions using **JWT authentication**, **OAuth**, and **AI analysis**.
 
@@ -26,12 +26,6 @@ A full-stack **AI-powered debugging assistant** that analyzes **source code + ru
   * React + Vite
   * Tailwind CSS
   * Monaco Code Editor
-* 🌐 **Deployment Ready**
-
-  * Backend: Render
-  * Frontend: Vercel
-* ⚙️ **Mock AI Mode** (no API cost)
-
 ---
 
 ## 🏗️ Tech Stack
